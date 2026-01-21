@@ -1,0 +1,80 @@
+# -----------------------------------------------------------------------
+# Archivo .gitignore optimizado para proyectos .NET / Node.js
+# -----------------------------------------------------------------------
+
+# -----------------
+# 1. Visual Studio / IDEs
+# -----------------
+# Archivos de caché y configuración de Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Rider (JetBrains IDE)
+.idea/
+
+# -----------------
+# 2. Directorios de Compilación y Ejecución (.NET)
+# -----------------
+**/bin/
+**/obj/
+[Bb]in/
+[Oo]bj/
+
+# Paquetes NuGet
+*.nupkg
+*.snupkg
+# Directorio de caché de paquetes (si se usa localmente)
+packages/
+
+# Archivos de símbolos de debugging
+*.pdb
+
+# Directorio de resultados de tests
+TestResults/
+
+# Archivos de base de datos local y otros backups
+*.mdf
+*.ldf
+*.bak
+
+# -----------------
+# 3. Caché de Node.js / Frontend (React/Angular/Vue)
+# -----------------
+node_modules/
+# Regla para asegurar que los node_modules en subdirectorios también se ignoran
+**/node_modules/
+
+# Directorios de salida de compilación de Frontend
+build/
+dist/
+out/
+.next/ # Next.js
+.nuxt/ # Nuxt.js
+
+# -----------------
+# 4. Archivos de Logs y Temporales
+# -----------------
+# Archivos de logs de la aplicación
+*.log
+
+# Archivos de caché o temporales
+temp/
+tmp/
+
+# -----------------
+# 5. Configuración de Seguridad y Entorno
+# -----------------
+# Archivos que contienen secretos o variables de entorno locales
+.env
+.env.*
+appsettings.Development.json # O cualquier archivo JSON con secretos
+
+# -----------------
+# 6. Docker
+# -----------------
+# Archivo de ignorados de Docker (para evitar que se suba dos veces)
+.dockerignore
+# Directorio de datos de volumen local (si no es persistente)
+docker_data/
